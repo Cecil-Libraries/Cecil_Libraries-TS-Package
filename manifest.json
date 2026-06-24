@@ -1,6 +1,6 @@
 {
   "name": "Cecil_Libraries_Package",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "https://stoatgames.icu/subsidiaries/cecil-libraries-organization/#header-container-subsite",
   "description": "This is the OFFICIAL Cecil Libraries Organization Package for the Cecil Libraries. Treat this package as a Dependency Package. The dlls will be added into both Patchers and Plugins folders of your Install.",
   "dependencies": []
